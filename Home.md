@@ -1,4 +1,8 @@
 # METROC++ (MErger TRees On C++)
+### (C) Edoardo Carlesi (2018-2019)
+
+This code computes the merger trees of halos in cosmological simulations, given a set of halo and particle catalogs.
+It has been tested on AHF (Amiga Halo Finder) catalogs so far but it can be extended easily to other file formats.
 
 ## Download
 
