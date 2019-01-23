@@ -3,6 +3,7 @@
 
 This code computes the merger trees of halos in cosmological simulations, given a set of halo and particle catalogs.
 It has been tested on AHF (Amiga Halo Finder) catalogs so far but it can be extended easily to other file formats.
+If you have any questions you can get in touch with me at ecarlesi @ aip.de
 
 ## Download
 
